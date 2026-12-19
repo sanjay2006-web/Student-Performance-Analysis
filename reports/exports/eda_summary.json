@@ -1,0 +1,46 @@
+{
+    "project": "Student Performance Analysis",
+    "stage": "Stage 3 - Exploratory Data Analysis",
+    "datasets": {
+        "Mathematics": {
+            "records": 395,
+            "columns": 33,
+            "average_final_grade": 10.42,
+            "missing_values": 0,
+            "duplicate_records": 0
+        },
+        "Portuguese": {
+            "records": 649,
+            "columns": 33,
+            "average_final_grade": 11.91,
+            "missing_values": 0,
+            "duplicate_records": 0
+        }
+    },
+    "total_records": 1044,
+    "quality_report_rows": 66,
+    "subject_comparison": [
+        {
+            "subject": "Mathematics",
+            "students": 395,
+            "average_G1": 10.91,
+            "average_G2": 10.71,
+            "average_G3": 10.42,
+            "median_G3": 11.0,
+            "std_G3": 4.58,
+            "minimum_G3": 0,
+            "maximum_G3": 20
+        },
+        {
+            "subject": "Portuguese",
+            "students": 649,
+            "average_G1": 11.4,
+            "average_G2": 11.57,
+            "average_G3": 11.91,
+            "median_G3": 12.0,
+            "std_G3": 3.23,
+            "minimum_G3": 0,
+            "maximum_G3": 19
+        }
+    ]
+}

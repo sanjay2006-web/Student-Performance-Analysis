@@ -1,0 +1,11 @@
+subject,absence_category,students,average_grade,median_grade
+Mathematics,0,115,8.44,10.0
+Mathematics,1-5,134,11.65,11.0
+Mathematics,6-10,80,11.4,11.0
+Mathematics,11-20,51,10.12,10.0
+Mathematics,Above 20,15,10.27,9.0
+Portuguese,0,244,12.04,13.0
+Portuguese,1-5,234,12.06,12.0
+Portuguese,6-10,122,11.85,11.0
+Portuguese,11-20,41,10.63,11.0
+Portuguese,Above 20,8,10.75,10.0

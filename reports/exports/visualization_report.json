@@ -1,0 +1,196 @@
+{
+    "project": "Student Performance Analysis",
+    "stage": "Stage 6 - Advanced Data Visualization",
+    "batches_completed": [
+        {
+            "batch": "6.1",
+            "charts": 4
+        },
+        {
+            "batch": "6.2",
+            "charts": 4
+        },
+        {
+            "batch": "6.3",
+            "charts": 4
+        },
+        {
+            "batch": "6.4",
+            "charts": 3
+        },
+        {
+            "batch": "6.5",
+            "charts": 4
+        },
+        {
+            "batch": "6.6",
+            "charts": 6
+        }
+    ],
+    "total_visualization_files": 25,
+    "visualizations": [
+        {
+            "category": "academic",
+            "filename": "grade_distribution.png",
+            "path": "reports\\figures\\stage6\\academic\\grade_distribution.png",
+            "format": ".png"
+        },
+        {
+            "category": "academic",
+            "filename": "grade_progression.png",
+            "path": "reports\\figures\\stage6\\academic\\grade_progression.png",
+            "format": ".png"
+        },
+        {
+            "category": "academic",
+            "filename": "interactive_grade_comparison.html",
+            "path": "reports\\figures\\stage6\\academic\\interactive_grade_comparison.html",
+            "format": ".html"
+        },
+        {
+            "category": "academic",
+            "filename": "pass_fail_comparison.png",
+            "path": "reports\\figures\\stage6\\academic\\pass_fail_comparison.png",
+            "format": ".png"
+        },
+        {
+            "category": "demographic",
+            "filename": "age_distribution.png",
+            "path": "reports\\figures\\stage6\\demographic\\age_distribution.png",
+            "format": ".png"
+        },
+        {
+            "category": "demographic",
+            "filename": "age_grade_relationship.png",
+            "path": "reports\\figures\\stage6\\demographic\\age_grade_relationship.png",
+            "format": ".png"
+        },
+        {
+            "category": "demographic",
+            "filename": "sex_distribution.png",
+            "path": "reports\\figures\\stage6\\demographic\\sex_distribution.png",
+            "format": ".png"
+        },
+        {
+            "category": "demographic",
+            "filename": "urban_rural_performance.png",
+            "path": "reports\\figures\\stage6\\demographic\\urban_rural_performance.png",
+            "format": ".png"
+        },
+        {
+            "category": "study_habits",
+            "filename": "free_time_analysis.png",
+            "path": "reports\\figures\\stage6\\study_habits\\free_time_analysis.png",
+            "format": ".png"
+        },
+        {
+            "category": "study_habits",
+            "filename": "previous_failures.png",
+            "path": "reports\\figures\\stage6\\study_habits\\previous_failures.png",
+            "format": ".png"
+        },
+        {
+            "category": "study_habits",
+            "filename": "social_activity.png",
+            "path": "reports\\figures\\stage6\\study_habits\\social_activity.png",
+            "format": ".png"
+        },
+        {
+            "category": "study_habits",
+            "filename": "studytime_performance.png",
+            "path": "reports\\figures\\stage6\\study_habits\\studytime_performance.png",
+            "format": ".png"
+        },
+        {
+            "category": "attendance",
+            "filename": "absence_category_performance.png",
+            "path": "reports\\figures\\stage6\\attendance\\absence_category_performance.png",
+            "format": ".png"
+        },
+        {
+            "category": "attendance",
+            "filename": "absence_distribution.png",
+            "path": "reports\\figures\\stage6\\attendance\\absence_distribution.png",
+            "format": ".png"
+        },
+        {
+            "category": "attendance",
+            "filename": "absence_grade_relationship.png",
+            "path": "reports\\figures\\stage6\\attendance\\absence_grade_relationship.png",
+            "format": ".png"
+        },
+        {
+            "category": "family",
+            "filename": "family_relationship.png",
+            "path": "reports\\figures\\stage6\\family\\family_relationship.png",
+            "format": ".png"
+        },
+        {
+            "category": "family",
+            "filename": "family_support.png",
+            "path": "reports\\figures\\stage6\\family\\family_support.png",
+            "format": ".png"
+        },
+        {
+            "category": "family",
+            "filename": "parental_education.png",
+            "path": "reports\\figures\\stage6\\family\\parental_education.png",
+            "format": ".png"
+        },
+        {
+            "category": "family",
+            "filename": "school_support.png",
+            "path": "reports\\figures\\stage6\\family\\school_support.png",
+            "format": ".png"
+        },
+        {
+            "category": "correlation",
+            "filename": "mathematics_grade_correlation.png",
+            "path": "reports\\figures\\stage6\\correlation\\mathematics_grade_correlation.png",
+            "format": ".png"
+        },
+        {
+            "category": "correlation",
+            "filename": "mathematics_pearson.png",
+            "path": "reports\\figures\\stage6\\correlation\\mathematics_pearson.png",
+            "format": ".png"
+        },
+        {
+            "category": "correlation",
+            "filename": "mathematics_spearman.png",
+            "path": "reports\\figures\\stage6\\correlation\\mathematics_spearman.png",
+            "format": ".png"
+        },
+        {
+            "category": "correlation",
+            "filename": "portuguese_grade_correlation.png",
+            "path": "reports\\figures\\stage6\\correlation\\portuguese_grade_correlation.png",
+            "format": ".png"
+        },
+        {
+            "category": "correlation",
+            "filename": "portuguese_pearson.png",
+            "path": "reports\\figures\\stage6\\correlation\\portuguese_pearson.png",
+            "format": ".png"
+        },
+        {
+            "category": "correlation",
+            "filename": "portuguese_spearman.png",
+            "path": "reports\\figures\\stage6\\correlation\\portuguese_spearman.png",
+            "format": ".png"
+        }
+    ],
+    "methodology": [
+        "Academic performance analysis",
+        "Demographic analysis",
+        "Study habits analysis",
+        "Attendance analysis",
+        "Family background analysis",
+        "Pearson and Spearman correlation"
+    ],
+    "limitations": [
+        "Visual associations do not establish causation.",
+        "The dataset represents two Portuguese schools.",
+        "Mathematics and Portuguese datasets may contain overlapping students."
+    ]
+}

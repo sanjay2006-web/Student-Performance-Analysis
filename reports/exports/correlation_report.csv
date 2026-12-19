@@ -1,0 +1,15 @@
+subject,feature,pearson_correlation,pearson_p_value,spearman_correlation,spearman_p_value
+Mathematics,studytime,0.0978,0.052061,0.1052,0.036674
+Mathematics,absences,0.0342,0.497332,0.0177,0.725363
+Mathematics,failures,-0.3604,0.0,-0.3612,0.0
+Mathematics,age,-0.1616,0.001271,-0.1734,0.000535
+Mathematics,famrel,0.0514,0.308552,0.055,0.275711
+Mathematics,goout,-0.1328,0.008229,-0.1661,0.000919
+Mathematics,health,-0.0613,0.223877,-0.0478,0.343471
+Portuguese,studytime,0.2498,0.0,0.2747,0.0
+Portuguese,absences,-0.0914,0.019896,-0.1585,5e-05
+Portuguese,failures,-0.3933,0.0,-0.4484,0.0
+Portuguese,age,-0.1065,0.006612,-0.0663,0.091596
+Portuguese,famrel,0.0634,0.106818,0.0478,0.22439
+Portuguese,goout,-0.0876,0.02557,-0.105,0.007443
+Portuguese,health,-0.0989,0.011749,-0.1057,0.007052

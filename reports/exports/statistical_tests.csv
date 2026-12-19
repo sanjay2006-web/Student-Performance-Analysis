@@ -1,0 +1,7 @@
+subject,test,comparison,statistic,p_value
+Mathematics,Mann-Whitney U,Family support: yes vs no,17410.0,0.3165433307095601
+Mathematics,Kruskal-Wallis,Study time categories,7.578856181381842,0.055566544434365706
+Mathematics,Chi-square,Family support vs pass status,1.138601673581746,0.2859479949107493
+Portuguese,Mann-Whitney U,Family support: yes vs no,51676.5,0.45493842458472633
+Portuguese,Kruskal-Wallis,Study time categories,50.31620817945674,6.841570528918375e-11
+Portuguese,Chi-square,Family support vs pass status,0.7292796131562389,0.393116793596736

@@ -1,0 +1,46 @@
+[
+    {
+        "subject": "math",
+        "experiment": "early_prediction",
+        "best_model": "Random Forest",
+        "metrics": {
+            "MAE": 2.968037974683545,
+            "RMSE": 3.740754383066386,
+            "R2": 0.3175707828665647
+        },
+        "model_file": "math_early_prediction_best_model.joblib"
+    },
+    {
+        "subject": "math",
+        "experiment": "late_prediction",
+        "best_model": "Gradient Boosting",
+        "metrics": {
+            "MAE": 1.1204717581933747,
+            "RMSE": 1.968760288752732,
+            "R2": 0.8109725364736837
+        },
+        "model_file": "math_late_prediction_best_model.joblib"
+    },
+    {
+        "subject": "portuguese",
+        "experiment": "early_prediction",
+        "best_model": "Tuned Gradient Boosting",
+        "metrics": {
+            "MAE": 2.0140833238132037,
+            "RMSE": 2.7468823607700714,
+            "R2": 0.22625282337761843
+        },
+        "model_file": "portuguese_early_prediction_best_model.joblib"
+    },
+    {
+        "subject": "portuguese",
+        "experiment": "late_prediction",
+        "best_model": "Tuned Random Forest",
+        "metrics": {
+            "MAE": 0.7019778623858757,
+            "RMSE": 1.2012056167217775,
+            "R2": 0.8520368171975031
+        },
+        "model_file": "portuguese_late_prediction_best_model.joblib"
+    }
+]

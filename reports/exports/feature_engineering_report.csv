@@ -1,0 +1,15 @@
+subject,feature,unique_values
+Mathematics,average_grade,54
+Mathematics,grade_improvement,17
+Mathematics,performance_category,4
+Mathematics,study_intensity,3
+Mathematics,attendance_category,4
+Mathematics,previous_failure_flag,2
+Mathematics,grade_progression,3
+Portuguese,average_grade,48
+Portuguese,grade_improvement,17
+Portuguese,performance_category,4
+Portuguese,study_intensity,3
+Portuguese,attendance_category,4
+Portuguese,previous_failure_flag,2
+Portuguese,grade_progression,3

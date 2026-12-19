@@ -1,0 +1,109 @@
+{
+    "project": "Student Performance Analysis",
+    "stage": "Stage 5",
+    "methodology": "Exploratory statistical analysis",
+    "pass_threshold": 10,
+    "subjects": {
+        "Mathematics": {
+            "student_records": 395,
+            "average_final_grade": 10.42,
+            "median_final_grade": 11.0,
+            "grade_standard_deviation": 4.58,
+            "pass_percentage": 67.09,
+            "study_time_average_grades": {
+                "1": 10.05,
+                "2": 10.17,
+                "3": 11.4,
+                "4": 11.26
+            },
+            "absence_average_grades": {
+                "0": 8.44,
+                "1-5": 11.65,
+                "6-10": 11.4,
+                "11-20": 10.12,
+                "Above 20": 10.27
+            },
+            "strongest_examined_spearman_association": {
+                "feature": "failures",
+                "correlation": -0.3612,
+                "p_value": 0.0
+            }
+        },
+        "Portuguese": {
+            "student_records": 649,
+            "average_final_grade": 11.91,
+            "median_final_grade": 12.0,
+            "grade_standard_deviation": 3.23,
+            "pass_percentage": 84.59,
+            "study_time_average_grades": {
+                "1": 10.84,
+                "2": 12.09,
+                "3": 13.23,
+                "4": 13.06
+            },
+            "absence_average_grades": {
+                "0": 12.04,
+                "1-5": 12.06,
+                "6-10": 11.85,
+                "11-20": 10.63,
+                "Above 20": 10.75
+            },
+            "strongest_examined_spearman_association": {
+                "feature": "failures",
+                "correlation": -0.4484,
+                "p_value": 0.0
+            }
+        }
+    },
+    "statistical_tests": [
+        {
+            "subject": "Mathematics",
+            "test": "Mann-Whitney U",
+            "comparison": "Family support: yes vs no",
+            "p_value": 0.3165433307095601,
+            "significant_at_0_05": false
+        },
+        {
+            "subject": "Mathematics",
+            "test": "Kruskal-Wallis",
+            "comparison": "Study time categories",
+            "p_value": 0.055566544434365706,
+            "significant_at_0_05": false
+        },
+        {
+            "subject": "Mathematics",
+            "test": "Chi-square",
+            "comparison": "Family support vs pass status",
+            "p_value": 0.2859479949107493,
+            "significant_at_0_05": false
+        },
+        {
+            "subject": "Portuguese",
+            "test": "Mann-Whitney U",
+            "comparison": "Family support: yes vs no",
+            "p_value": 0.45493842458472633,
+            "significant_at_0_05": false
+        },
+        {
+            "subject": "Portuguese",
+            "test": "Kruskal-Wallis",
+            "comparison": "Study time categories",
+            "p_value": 6.841570528918375e-11,
+            "significant_at_0_05": true
+        },
+        {
+            "subject": "Portuguese",
+            "test": "Chi-square",
+            "comparison": "Family support vs pass status",
+            "p_value": 0.393116793596736,
+            "significant_at_0_05": false
+        }
+    ],
+    "limitations": [
+        "Observational data cannot establish causation.",
+        "The dataset represents two Portuguese schools.",
+        "Statistical tests are exploratory.",
+        "Multiple testing has not been adjusted.",
+        "The dataset does not contain a universal student identifier."
+    ]
+}

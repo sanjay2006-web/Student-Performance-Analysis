@@ -1,0 +1,25 @@
+{
+    "project": "Student Performance Analysis",
+    "stage": "Stage 4",
+    "processing": {
+        "missing_values": "Treated where necessary",
+        "duplicates": "Investigated and exact duplicates removed",
+        "outliers": "Identified using IQR; retained",
+        "categorical_encoding": "One-hot encoding",
+        "feature_engineering": true
+    },
+    "datasets": {
+        "mathematics_records": 395,
+        "portuguese_records": 649,
+        "combined_records": 1044
+    },
+    "features_created": [
+        "average_grade",
+        "grade_improvement",
+        "performance_category",
+        "study_intensity",
+        "attendance_category",
+        "previous_failure_flag",
+        "grade_progression"
+    ]
+}
